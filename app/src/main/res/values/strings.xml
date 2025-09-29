@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TestApp</string>
+    <string name="go">go</string>
+    <string name="last_name">last name</string>
+    <string name="name">Name</string>
+    <string name="welcome">welcome</string>
+</resources>
